@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shweta Madde — Junior Web Developer (Frontend)</title>
+  <meta name="description"
+    content="Portfolio of Shweta Madde, a junior frontend web developer who builds responsive, mobile-friendly websites with HTML5, CSS3, JavaScript and WordPress.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <noscript>
+    <style>
+      .fade-in {
+        opacity: 1;
+        transform: none;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">SM<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-btn">Contact</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text fade-in">
+            <p class="hero-role">Junior Web Developer &middot; Frontend</p>
+            <h1>Hi, I'm <span>Shweta Madde</span>. I turn mockups into clean, mobile-friendly websites.</h1>
+            <p class="hero-desc">1 year of experience building responsive real estate websites with HTML5, CSS3,
+              JavaScript and WordPress (Elementor). Currently learning React to build larger, component-based apps.</p>
+
+            <div class="hero-btns">
+              <a href="#projects" class="btn">View projects</a>
+              <a href="#contact" class="btn btn-outline">Let's talk</a>
+              <a href="assets/Shweta_Madde_Resume.pdf" class="resume-link" download>Download resume &darr;</a>
+            </div>
+          </div>
+
+          <div class="code-box fade-in" aria-hidden="true">
+            <div class="code-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="file-name">shweta.js</span>
+            </div>
+            <pre><span class="cm">// who I am, in one object</span>
+<span class="kw">const</span> <span class="var">shweta</span> = {
+  <span class="prop">role</span>:     <span class="str">"Junior Web Developer"</span>,
+  <span class="prop">focus</span>:    <span class="str">"Frontend"</span>,
+  <span class="prop">stack</span>:    [<span class="str">"HTML5"</span>, <span class="str">"CSS3"</span>, <span class="str">"JavaScript"</span>,
+            <span class="str">"WordPress"</span>],
+  <span class="prop">learning</span>: <span class="str">"React"</span>,
+  <span class="prop">based</span>:    <span class="str">"Bhiwandi, India"</span>,
+  <span class="prop">available</span>: <span class="bool">true</span>
+};</pre>
+          </div>
+        </div>
+
+        <ul class="stats">
+          <li class="stat fade-in"><strong data-count="1" data-suffix=" yr">1 yr</strong><span>Professional
+              experience</span></li>
+          <li class="stat fade-in"><strong data-count="100" data-suffix="+">100+</strong><span>Reusable templates</span>
+          </li>
+          <li class="stat fade-in"><strong data-count="30" data-suffix="+">30+</strong><span>Projects delivered</span>
+          </li>
+          <li class="stat fade-in"><strong data-count="20" data-suffix="+">20+</strong><span>Site structures</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-heading fade-in">
+            <p class="section-label">About</p>
+            <h2>Clean pages, fewer surprises.</h2>
+          </div>
+
+          <div class="about-text fade-in">
+            <p>I'm a Junior Web Developer who builds responsive real estate websites using HTML5, CSS3, JavaScript and
+              WordPress with Elementor. I add JavaScript interactions like forms and pricing tables, fix cross-browser
+              bugs on live sites, and work with design and SEO teams to turn mockups into clean, mobile-friendly pages.
+            </p>
+            <p>I'm a B.Sc. IT graduate from Mumbai University (CGPA 8.30/10) with a strong interest in frontend
+              development, and I'm currently learning React.</p>
+          </div>
+        </div>
+
+        <ul class="about-info">
+          <li class="fade-in"><span>Location</span>Bhiwandi, Maharashtra</li>
+          <li class="fade-in"><span>Education</span>B.Sc. IT, Mumbai University</li>
+          <li class="fade-in"><span>Now learning</span>React</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="bg-light" id="skills">
+      <div class="container">
+        <p class="section-label">Skills</p>
+        <h2>What I work with</h2>
+
+        <div class="skills-grid">
+          <div class="skill-box fade-in">
+            <h3>Frontend</h3>
+            <ul class="skill-tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (ES6)</li>
+              <li>Bootstrap</li>
+              <li>Flexbox</li>
+              <li>CSS Grid</li>
+              <li>Responsive / Mobile-First</li>
+              <li>Cross-Browser Testing</li>
+              <li>Browser DevTools</li>
+              <li class="learning">React (learning)</li>
+            </ul>
+          </div>
+
+          <div class="skill-box fade-in">
+            <h3>CMS</h3>
+            <ul class="skill-tags">
+              <li>WordPress</li>
+              <li>Elementor</li>
+              <li>Custom templates</li>
+              <li>Forms</li>
+              <li>Dynamic content</li>
+            </ul>
+          </div>
+
+          <div class="skill-box fade-in">
+            <h3>Tools</h3>
+            <ul class="skill-tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>FileZilla (FTP)</li>
+              <li>Netlify</li>
+            </ul>
+          </div>
+
+          <div class="skill-box fade-in">
+            <h3>Other</h3>
+            <ul class="skill-tags">
+              <li>Python (fundamentals)</li>
+              <li>SQL (CRUD)</li>
+              <li>DBMS concepts</li>
+              <li>SEO-friendly structure</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <div class="container">
+        <p class="section-label">Experience</p>
+        <h2>Where I've worked</h2>
+
+        <div class="job fade-in">
+          <div class="job-top">
+            <div>
+              <h3>Junior Web Developer</h3>
+              <p class="job-company">The Big Carpet (TBC), Bhiwandi</p>
+            </div>
+            <span class="date-tag">Jul 2025 – Jul 2026</span>
+          </div>
+
+          <ul class="job-list">
+            <li>Built and maintained responsive, mobile-friendly multi-page websites using HTML5, CSS3 and JavaScript,
+              tested across browsers and devices.</li>
+            <li>Worked on <strong>100+ reusable template designs</strong> and <strong>20+ site structures</strong>
+              across PHP-based and WordPress (Elementor) websites, keeping updates consistent across live pages.</li>
+            <li>Designed new page sections (forms, pricing tables, galleries) for <strong>30+ projects</strong> using
+              HTML, CSS and JavaScript inside reusable templates.</li>
+            <li>Updated content, colour codes and image alt/title attributes in templates, keeping branding consistent
+              and pages SEO-friendly.</li>
+            <li>Fixed layout and cross-browser bugs on live sites using browser developer tools.</li>
+            <li>Worked with design and SEO teams to turn mockups into clean pages, and deployed updates to live servers
+              via FileZilla, verifying pages after release.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="bg-light" id="projects">
+      <div class="container">
+        <p class="section-label">Projects</p>
+        <h2>Things I've built</h2>
+
+        <div class="project-grid">
+          <div class="project-card fade-in">
+            <span class="project-number">01</span>
+            <h3>Real Estate Project Microsites</h3>
+            <p>Responsive multi-page property websites (Amenities, Location, Floor Plans, Gallery, Blog) with hand-coded
+              layouts, JavaScript interactions, dynamic pricing tables, lead-capture forms, embedded maps and a reusable
+              listing template.</p>
+            <ul class="tech">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>WordPress</li>
+              <li>Elementor</li>
+            </ul>
+          </div>
+
+          <div class="project-card fade-in">
+            <span class="project-number">02</span>
+            <h3>UrbanCart — E-commerce Landing Page</h3>
+            <p>Fully responsive storefront page with a hero section, 8-card category grid, search bar and sticky-style
+              navigation using Flexbox, CSS Grid and media queries. Add to Cart buttons update a live navbar counter via
+              DOM manipulation and event listeners.</p>
+            <ul class="tech">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+            <a href="https://urbancart-demo.netlify.app" class="project-link" target="_blank"
+              rel="noopener noreferrer">Live demo &#8599;</a>
+          </div>
+
+          <div class="project-card fade-in">
+            <span class="project-number">03</span>
+            <h3>SlotSpace — RFID Parking Dashboard</h3>
+            <p>Browser-based parking dashboard inspired by my college IoT project. Includes vehicle registration with
+              input validation, simulated RFID scans for entry and exit, vehicle-type fee calculation, a 50-slot live
+              occupancy map and parking history saved in localStorage.</p>
+            <ul class="tech">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>localStorage</li>
+            </ul>
+            <a href="https://slotspace-parking.netlify.app" class="project-link" target="_blank"
+              rel="noopener noreferrer">Live demo &#8599;</a>
+          </div>
+
+          <div class="project-card fade-in">
+            <span class="project-number">04</span>
+            <h3>Interactive Calculator</h3>
+            <p>Calculator with arithmetic and percentage operations, decimal input, clear/delete controls and
+              divide-by-zero handling.</p>
+            <ul class="tech">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+            <a href="https://simple-calcy-sm.netlify.app" class="project-link" target="_blank"
+              rel="noopener noreferrer">Live demo &#8599;</a>
+          </div>
+        </div>
+
+        <p class="github-text">More code on <a href="https://github.com/Mshweta29" target="_blank"
+            rel="noopener noreferrer">GitHub @Mshweta29 &#8599;</a></p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <div class="container">
+        <p class="section-label">Education</p>
+        <h2>Learning &amp; certifications</h2>
+
+        <div class="edu-grid">
+          <div class="box fade-in">
+            <span class="date-tag">2022 – 2025</span>
+            <h3>B.Sc. in Information Technology</h3>
+            <p>University of Mumbai · B.N.N. College (A.S. &amp; C.), Bhiwandi</p>
+            <p class="cgpa">CGPA <strong>8.30</strong> / 10</p>
+          </div>
+
+          <div class="box fade-in">
+            <h3>Certifications</h3>
+            <ul class="job-list">
+              <li>Deloitte Technology Virtual Job Simulation — Forage</li>
+              <li>AI Engineer Program — OneRoadmap</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="bg-light" id="contact">
+      <div class="container">
+        <p class="section-label">Contact</p>
+        <h2>Got a project? Send me a brief.</h2>
+        <p class="contact-intro">Fill in the brief on the left and watch it take shape on the right. I'll reply by
+          email.</p>
+
+        <div class="contact-wrapper">
+
+          <div class="form-box fade-in">
+            <div class="form-bar" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="file-name">brief.form</span>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <!-- Hidden field, only bots fill this -->
+              <div class="hidden-field" aria-hidden="true">
+                <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+              </div>
+
+              <div class="form-group" id="nameGroup">
+                <label for="name"><span class="step">01</span>Your name</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Priya Sharma" autocomplete="name"
+                  maxlength="50" aria-describedby="nameError">
+                <p class="error" id="nameError"></p>
+              </div>
+
+              <div class="form-group" id="emailGroup">
+                <label for="email"><span class="step">02</span>Email address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email"
+                  aria-describedby="emailError">
+                <p class="error" id="emailError"></p>
+              </div>
+
+              <fieldset class="form-group" id="topicGroup" aria-describedby="topicError">
+                <legend><span class="step">03</span>What do you need?</legend>
+                <div class="options">
+                  <label class="option"><input type="radio" name="topic" value="A new website"><span>A new
+                      website</span></label>
+                  <label class="option"><input type="radio" name="topic" value="Landing page"><span>Landing
+                      page</span></label>
+                  <label class="option"><input type="radio" name="topic" value="WordPress / Elementor"><span>WordPress /
+                      Elementor</span></label>
+                  <label class="option"><input type="radio" name="topic" value="Fix a bug"><span>Fix a
+                      bug</span></label>
+                  <label class="option"><input type="radio" name="topic" value="Something else"><span>Something
+                      else</span></label>
+                </div>
+                <p class="error" id="topicError"></p>
+              </fieldset>
+
+              <div class="form-group" id="messageGroup">
+                <label for="message"><span class="step">04</span>Tell me about it</label>
+                <textarea id="message" name="message" rows="5" maxlength="500"
+                  placeholder="What are you building, who is it for, and when do you need it?"
+                  aria-describedby="messageError"></textarea>
+                <div class="message-bottom">
+                  <p class="error" id="messageError"></p>
+                  <span class="char-count" id="charCount">0 / 500</span>
+                </div>
+              </div>
+
+              <p class="form-message" id="formError" role="alert" hidden></p>
+
+              <button type="submit" class="btn" id="submitBtn">Send brief &rarr;</button>
+            </form>
+
+            <div class="success-box" id="formSuccess" hidden>
+              <div class="success-icon">&#10003;</div>
+              <h3>Brief ready!</h3>
+              <p id="successText"></p>
+              <button type="button" class="btn btn-outline" id="newMessageBtn">Write another</button>
+            </div>
+          </div>
+
+          <aside class="contact-side">
+            <div class="preview-box fade-in">
+              <div class="preview-top">
+                <span class="preview-label">Live preview</span>
+                <span class="stamp" id="stamp">DRAFT</span>
+              </div>
+
+              <div class="preview-row"><span>To</span><b>Shweta Madde</b></div>
+              <div class="preview-row"><span>From</span><b id="previewFrom" class="empty">your name &lt;your
+                  email&gt;</b></div>
+              <div class="preview-row"><span>Topic</span><b id="previewTopic" class="empty">pick a topic</b></div>
+
+              <p class="preview-message empty" id="previewMessage">Your message will appear here as you type...</p>
+
+              <div class="progress" id="progress" role="progressbar" aria-label="Brief completeness" aria-valuemin="0"
+                aria-valuemax="4" aria-valuenow="0">
+                <div class="progress-bar" id="progressBar"></div>
+              </div>
+
+              <ul class="checklist">
+                <li data-check="name">Name looks good</li>
+                <li data-check="email">Email is valid</li>
+                <li data-check="topic">Topic selected</li>
+                <li data-check="message">Message has enough detail</li>
+              </ul>
+            </div>
+
+            <ul class="contact-info fade-in">
+              <li><span>Email</span><a href="mailto:shwetamadde.dev@gmail.com">shwetamadde.dev@gmail.com</a></li>
+              <li><span>Phone</span><a href="tel:+919284276270">+91 92842 76270</a></li>
+              <li><span>LinkedIn</span><a href="https://linkedin.com/in/shweta-madde" target="_blank"
+                  rel="noopener noreferrer">shweta-madde</a></li>
+              <li><span>GitHub</span><a href="https://github.com/Mshweta29" target="_blank"
+                  rel="noopener noreferrer">Mshweta29</a></li>
+            </ul>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Shweta Madde. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/form.js"></script>
+</body>
+
+</html>
