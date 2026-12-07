@@ -2,7 +2,7 @@
 
 My personal portfolio website. It shows my skills, work experience, projects and education, and has a contact form where visitors can send me a project brief.
 
-**Live site:** [add your Netlify link here]
+**Live site:** https://shwetamadde.netlify.app/
 
 ## What's Inside
 
